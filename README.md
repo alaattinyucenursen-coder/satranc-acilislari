@@ -1,6 +1,6 @@
 # Satranç Açılışları: Usta Maçlarıyla Çalışma
 
-Belirli açılışları (Vezir Gambiti, Nimzo-Hint, Sicilya Alapin, Sicilya 2.Nc3 e6 3.g3 a6, Sicilya 2.Nc3 e6 3.g3 d5, Sicilya Kan ve Slav; Slav için hem Siyahın hem Beyazın kazandığı maçlar) usta maçları üzerinden çalışmak için tarayıcıda çalışan bir program. Her maçta:
+Belirli açılışları (Vezir Gambiti, Nimzo-Hint, Sicilya Alapin, Sicilya 2.Nc3 e6 3.g3 a6, Sicilya 2.Nc3 e6 3.g3 d5, Sicilya Kan, Slav ve Stafford Gambiti; Slav için hem Siyahın hem Beyazın kazandığı maçlar) usta maçları üzerinden çalışmak için tarayıcıda çalışan bir program. Her maçta:
 
 - iki tarafın genel planı,
 - hamle hamle açıklama (Beyaz ve Siyah için ayrı ayrı),
@@ -134,6 +134,20 @@ Tam 1.e4 c5 2.Nc3 e6 3.g3 d5 4.Bg2 sırasıyla Siyahın kazandığı yalnızca d
 | e5 piyonu, d6’ya giren at ve zıt renkli fillerle kazanılan oyun sonu | Topalov – Anand, Sofya 2010 | Kasparov – Shirov, Dos Hermanas 1996; Smislov – Botvinnik, Dünya Şampiyonası maçı 1954, 11. oyun |
 | Nh4xg6, vezir kanadında yayılma ve b8’de vezir vuruşu | Nakamura – Topalov, Moskova 2016 | Bareev – Kobalia, Aeroflot Open, Moskova 2010; Korçnoy – S. Polgar, San Francisco 1995 |
 | Ne5 ve f3 ile c4’ü geri almak, sonra e4 merkezi | Ding – Caruana, Yekaterinburg 2020 | Taimanov – Simic, Vrnjacka Banja 1974; Giri – P.H. Nielsen, Remco Heite turnuvası 2010 |
+
+### Stafford Gambiti (Siyahın kazandığı maçlar)
+
+1.e4 e5 2.Nf3 Nf6 3.Nxe5 Nc6. Motor gambiti doğru bulmaz; maçların çoğu hızlı ya da yıldırım oyunudur ve notlar Beyazın doğru savunmasını da gösterir.
+
+| Tema | Maç | Alıştırma kaynakları |
+| --- | --- | --- |
+| 5.Bc4? sonrası ...Ng4-e5: vezir tuzağı ve f3’te at fedası | Demin – Rosen, Titled Tuesday 2021 | Nguyen Hong Nhung – Tay, Titled Tuesday 2022; Anupam – Alonso Orta, Titled Tuesday 2024 |
+| Bxe3 fxe3 sonrası ...Qg3+: kara karelerde karşı oyun | Sethuraman – L. van Foreest, Sitges 2021 (hızlı eşitlik bozma) | Zienkiewicz – Mallassagne, 2020 (Bg5 tuzağı); Fieberg – Weishaeutel, Titled Tuesday 2021 |
+| ...Bxh3 fedası: kısa roka karşı vezir g3’te | Kamsky – Pranav, Titled Tuesday 2022 | Diaz Garcia – Weishaeutel, Titled Tuesday 2023; Lhotsky – Steinbauer, Ceske Budejovice 2021 |
+| ...Ng4, Bxg4 hxg4 yapısı: karşılıklı rok ve fil çifti | Gabrielian – Caruana, Titled Tuesday 2022 | Vine – Bettalli, Titled Tuesday 2022; Valle – Kvaloy, Titled Tuesday 2023 |
+| h-hattı tuzağı: ...Ng4 fedası ve h1’de mat | Erenburg – Rosen, Dünya Yıldırım Şampiyonası, New York 2024 | Manukian – Weishaeutel, Titled Tuesday 2022; Micic – Kochiev, Titled Tuesday 2023 |
+
+Stafford maçları ve alıştırma pozisyonları [The Week in Chess](https://theweekinchess.com/) arşivinden (rozim/ChessData yansısı) alındı; motor değerlendirmeleri Stockfish 16 (derinlik 20–22) ile yapıldı.
 
 Maç kayıtları [PgnMentor](https://www.pgnmentor.com/) oyuncu arşivlerinden alındı. Açıklamalardaki motor değerlendirmeleri ve alıştırma çözümleri Stockfish ile kontrol edildi.
 
