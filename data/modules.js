@@ -8,5 +8,6 @@ import sicilyaKan from './sicilya-kan.js';
 import slav from './slav.js';
 import slavBeyaz from './slav-beyaz.js';
 import stafford from './stafford.js';
+import staffordBeyaz from './stafford-beyaz.js';
 
-export default [vezirGambiti, nimzoHint, sicilyaAlapin, sicilyaKapaliA6, sicilyaKapaliD5, sicilyaKan, slav, slavBeyaz, stafford];
+export default [vezirGambiti, nimzoHint, sicilyaAlapin, sicilyaKapaliA6, sicilyaKapaliD5, sicilyaKan, slav, slavBeyaz, stafford, staffordBeyaz];

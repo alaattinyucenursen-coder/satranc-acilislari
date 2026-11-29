@@ -1,6 +1,6 @@
 # Satranç Açılışları: Usta Maçlarıyla Çalışma
 
-Belirli açılışları (Vezir Gambiti, Nimzo-Hint, Sicilya Alapin, Sicilya 2.Nc3 e6 3.g3 a6, Sicilya 2.Nc3 e6 3.g3 d5, Sicilya Kan, Slav ve Stafford Gambiti; Slav için hem Siyahın hem Beyazın kazandığı maçlar) usta maçları üzerinden çalışmak için tarayıcıda çalışan bir program. Her maçta:
+Belirli açılışları (Vezir Gambiti, Nimzo-Hint, Sicilya Alapin, Sicilya 2.Nc3 e6 3.g3 a6, Sicilya 2.Nc3 e6 3.g3 d5, Sicilya Kan, Slav ve Stafford Gambiti; Slav ve Stafford için hem Siyahın hem Beyazın kazandığı maçlar) usta maçları üzerinden çalışmak için tarayıcıda çalışan bir program. Her maçta:
 
 - iki tarafın genel planı,
 - hamle hamle açıklama (Beyaz ve Siyah için ayrı ayrı),
@@ -146,6 +146,16 @@ Tam 1.e4 c5 2.Nc3 e6 3.g3 d5 4.Bg2 sırasıyla Siyahın kazandığı yalnızca d
 | ...Bxh3 fedası: kısa roka karşı vezir g3’te | Kamsky – Pranav, Titled Tuesday 2022 | Diaz Garcia – Weishaeutel, Titled Tuesday 2023; Lhotsky – Steinbauer, Ceske Budejovice 2021 |
 | ...Ng4, Bxg4 hxg4 yapısı: karşılıklı rok ve fil çifti | Gabrielian – Caruana, Titled Tuesday 2022 | Vine – Bettalli, Titled Tuesday 2022; Valle – Kvaloy, Titled Tuesday 2023 |
 | h-hattı tuzağı: ...Ng4 fedası ve h1’de mat | Erenburg – Rosen, Dünya Yıldırım Şampiyonası, New York 2024 | Manukian – Weishaeutel, Titled Tuesday 2022; Micic – Kochiev, Titled Tuesday 2023 |
+
+### Stafford Gambiti (Beyazın kazandığı maçlar)
+
+Aynı gambitin Beyaz tarafından çürütülüşü: merkez hamleleri, 7.h3 Qd4 sonrası 8.Rf1 ve 4.Nf3 ile gambiti reddetmek. Üç maç da çevrim içi yıldırım (Titled Tuesday) maçıdır.
+
+| Tema | Maç | Alıştırma kaynakları |
+| --- | --- | --- |
+| At g4’te dururken d4: fili kovmak ve merkezi kurmak | Praggnanandhaa – Kvaløy, Titled Tuesday 2023 | Bettalli – Rosen, Titled Tuesday 2024; Nagare – Kvaløy, Titled Tuesday 2025 |
+| 7.h3 Qd4 sonrası 8.Rf1 ve h2’de kapana kısılan vezir | Demchenko – Rosen, Titled Tuesday 2024 | Perossa – Rosen, Titled Tuesday 2026; Mammadzada – Hungaski, Titled Tuesday 2025 |
+| Gambiti reddetmek: 4.Nf3 ve sabırlı oyunsonu | Kamsky – Rosen, Titled Tuesday 2024 | Goryachkina – Rosen, Titled Tuesday 2022; Deichmann – Rosen, Titled Tuesday 2026 |
 
 Stafford maçları ve alıştırma pozisyonları [The Week in Chess](https://theweekinchess.com/) arşivinden (rozim/ChessData yansısı) alındı; motor değerlendirmeleri Stockfish 16 (derinlik 20–22) ile yapıldı.
 
